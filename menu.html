@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>菜单 - Andthen咖啡屋</title>
+    <!-- 链接外部 CSS 文件 -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- 菜单页专用样式 -->
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">Andthen咖啡屋</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="menu.html" class="active">菜单</a></li>
+                <li><a href="order.html">订单</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-title">
+        <h1>我们的菜单</h1>
+        <p>精选优质咖啡豆，为您呈现最佳风味</p>
+    </section>
+
+    <!-- 菜单分类导航 -->
+    <section class="menu-categories">
+        <button class="category-btn active" data-category="all">全部</button>
+        <button class="category-btn" data-category="coffee">咖啡</button>
+        <button class="category-btn" data-category="tea">茶饮</button>
+        <button class="category-btn" data-category="dessert">甜点</button>
+    </section>
+
+    <!-- 菜单列表 -->
+    <section class="menu-list">
+        <!-- 咖啡类 -->
+        <div class="menu-item" data-category="coffee">
+            <div class="item-image">
+                <img src="images/latte.jpg" alt="拿铁">
+            </div>
+            <div class="item-info">
+                <h3>拿铁</h3>
+                <p class="description">浓缩咖啡搭配丝滑牛奶</p>
+                <span class="price">¥28</span>
+            </div>
+        </div>
+
+        <div class="menu-item" data-category="coffee">
+            <div class="item-image">
+                <img src="images/cappuccino.jpg" alt="卡布奇诺">
+            </div>
+            <div class="item-info">
+                <h3>卡布奇诺</h3>
+                <p class="description">咖啡、牛奶与奶泡的完美平衡</p>
+                <span class="price">¥30</span>
+            </div>
+        </div>
+
+        <div class="menu-item" data-category="coffee">
+            <div class="item-image">
+                <img src="images/americano.jpg" alt="美式咖啡">
+            </div>
+            <div class="item-info">
+                <h3>美式咖啡</h3>
+                <p class="description">纯正浓缩咖啡加水稀释</p>
+                <span class="price">¥25</span>
+            </div>
+        </div>
+
+        <!-- 茶饮类 -->
+        <div class="menu-item" data-category="tea">
+            <div class="item-image">
+                <img src="images/green-tea.jpg" alt="抹茶拿铁">
+            </div>
+            <div class="item-info">
+                <h3>抹茶拿铁</h3>
+                <p class="description">日式抹茶与牛奶的融合</p>
+                <span class="price">¥32</span>
+            </div>
+        </div>
+
+        <!-- 甜点类 -->
+        <div class="menu-item" data-category="dessert">
+            <div class="item-image">
+                <img src="images/tiramisu.jpg" alt="提拉米苏">
+            </div>
+            <div class="item-info">
+                <h3>提拉米苏</h3>
+                <p class="description">经典意式甜点</p>
+                <span class="price">¥38</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚信息 -->
+    <footer>
+        <div class="footer-content">
+            <p>地址：XX 路 XX 号</p>
+            <p>电话：123-4567-890</p>
+            <p>营业时间：周一至周日 8:00-22:00</p>
+        </div>
+        <p class="copyright">© 2026 Andthen 版权所有</p>
+    </footer>
+
+    <!-- 链接外部 JavaScript 文件 -->
+    <script src="js/script.js"></script>
+    <!-- 菜单页专用脚本 -->
+    <script src="js/menu.js"></script>
+</body>
+</html>

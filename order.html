@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>订单 - Andthen咖啡屋</title>
+    <!-- 链接外部 CSS 文件 -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- 订单页专用样式 -->
+    <link rel="stylesheet" href="css/order.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">Andthen咖啡屋</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="menu.html" class="active">菜单</a></li>
+                <li><a href="order.html">订单</a></li>
+            </ul>
+            <!-- 购物车图标 -->
+            <div class="cart-icon">
+                <span class="cart-count">0</span>
+                <a href="#cart">🛒</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-title">
+        <h1>我的订单</h1>
+        <p>查看和管理您的订单</p>
+    </section>
+
+    <!-- 订单页面主体 -->
+    <main class="order-container">
+        <!-- 左侧：购物车/订单表单 -->
+        <section class="order-form-section">
+            <h2>新建订单</h2>
+            <form id="orderForm" class="order-form">
+                <!-- 选择商品 -->
+                <div class="form-group">
+                    <label for="product">选择商品</label>
+                    <select id="product" name="product" required>
+                        <option value="">请选择...</option>
+                        <option value="latte">拿铁 - ¥28</option>
+                        <option value="cappuccino">卡布奇诺 - ¥30</option>
+                        <option value="americano">美式咖啡 - ¥25</option>
+                        <option value="matcha">抹茶拿铁 - ¥32</option>
+                        <option value="tiramisu">提拉米苏 - ¥38</option>
+                    </select>
+                </div>
+
+                <!-- 数量 -->
+                <div class="form-group">
+                    <label for="quantity">数量</label>
+                    <input type="number" id="quantity" name="quantity" min="1" max="10" value="1" required>
+                </div>
+
+                <!-- 规格选项 -->
+                <div class="form-group">
+                    <label>规格选项</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="size" value="large"> 大杯 (+¥5)</label>
+                        <label><input type="checkbox" name="sugar" value="less"> 少糖</label>
+                        <label><input type="checkbox" name="ice" value="no"> 去冰</label>
+                    </div>
+                </div>
+
+                <!-- 取餐方式 -->
+                <div class="form-group">
+                    <label>取餐方式</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="pickup" value="store" checked> 店内取餐</label>
+                        <label><input type="radio" name="pickup" value="delivery"> 外卖配送</label>
+                    </div>
+                </div>
+
+                <!-- 联系方式 -->
+                <div class="form-group">
+                    <label for="phone">联系电话</label>
+                    <input type="tel" id="phone" name="phone" placeholder="请输入手机号" required>
+                </div>
+
+                <!-- 备注 -->
+                <div class="form-group">
+                    <label for="note">备注</label>
+                    <textarea id="note" name="note" rows="3" placeholder="如有特殊要求请填写"></textarea>
+                </div>
+
+                <!-- 提交按钮 -->
+                <button type="submit" class="submit-btn">提交订单</button>
+            </form>
+        </section>
+
+        <!-- 右侧：订单摘要/购物车 -->
+        <section class="order-summary-section">
+            <h2>订单摘要</h2>
+            <div class="order-summary">
+                <div class="summary-item">
+                    <span class="item-name">商品</span>
+                    <span class="item-qty">数量</span>
+                    <span class="item-price">小计</span>
+                </div>
+                <!-- 动态添加订单项 -->
+                <div id="orderItems" class="order-items">
+                    <p class="empty-msg">暂无商品</p>
+                </div>
+
+                <!-- 费用明细 -->
+                <div class="summary-totals">
+                    <div class="total-row">
+                        <span>商品总额</span>
+                        <span id="subtotal">¥0</span>
+                    </div>
+                    <div class="total-row">
+                        <span>配送费</span>
+                        <span id="deliveryFee">¥0</span>
+                    </div>
+                    <div class="total-row discount">
+                        <span>优惠</span>
+                        <span id="discount">-¥0</span>
+                    </div>
+                    <div class="total-row final">
+                        <span>应付总额</span>
+                        <span id="total">¥0</span>
+                    </div>
+                </div>
+
+                <!-- 结算按钮 -->
+                <button class="checkout-btn" id="checkoutBtn">立即结算</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- 订单历史列表（可选） -->
+    <section class="order-history">
+        <h2>订单历史</h2>
+        <table class="history-table">
+            <thead>
+                <tr>
+                    <th>订单号</th>
+                    <th>日期</th>
+                    <th>商品</th>
+                    <th>金额</th>
+                    <th>状态</th>
+                </tr>
+            </thead>
+            <tbody id="orderHistoryBody">
+                <!-- 动态加载历史订单 -->
+                <tr>
+                    <td>ORD20260301001</td>
+                    <td>2026-03-01</td>
+                    <td>拿铁 x2</td>
+                    <td>¥56</td>
+                    <td><span class="status completed">已完成</span></td>
+                </tr>
+                <tr>
+                    <td>ORD20260302001</td>
+                    <td>2026-03-02</td>
+                    <td>卡布奇诺 x1</td>
+                    <td>¥30</td>
+                    <td><span class="status pending">处理中</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- 页脚信息 -->
+    <footer>
+        <div class="footer-content">
+            <p>地址：XX 路 XX 号</p>
+            <p>电话：123-4567-890</p>
+            <p>营业时间：周一至周日 8:00-22:00</p>
+        </div>
+        <p class="copyright">© 2026 Andthen 版权所有</p>
+    </footer>
+
+    <!-- 链接 JavaScript 文件 -->
+    <script src="js/script.js"></script>
+    <!-- 订单页专用脚本 -->
+    <script src="js/order.js"></script>
+</body>
+</html>

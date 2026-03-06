@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首页 - Andthen 咖啡屋</title>
+    <!-- 链接外部 CSS 文件 -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">☕ Andthen 咖啡屋</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="menu.html">菜单</a></li>
+                <li><a href="order.html">订单</a></li>
+                <li><a href="about.html">关于我们</a></li>
+                <li><a href="contact.html">联系</a></li>
+            </ul>
+            <!-- 购物车图标 -->
+            <div class="cart-icon">
+                <span class="cart-count">0</span>
+                <a href="order.html">🛒</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 主横幅区域 -->
+    <section class="banner">
+        <div class="banner-content">
+            <h1>欢迎来到 Andthen 咖啡屋</h1>
+            <p>品味时光，享受每一杯的温暖</p>
+            <div class="banner-buttons">
+                <a href="menu.html" class="btn btn-primary">浏览菜单</a>
+                <a href="order.html" class="btn btn-secondary">立即下单</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 特色推荐区 -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-title">今日推荐</h2>
+            <p class="section-subtitle">精选优质咖啡豆，为您呈现最佳风味</p>
+            
+            <div class="featured-grid">
+                <!-- 拿铁 -->
+                <div class="featured-item">
+                    <div class="item-image">
+                        <img src="images/Natie.jpg" alt="拿铁">
+                    </div>
+                    <div class="item-info">
+                        <h3>拿铁</h3>
+                        <p class="description">浓缩咖啡搭配丝滑牛奶，奶香浓郁</p>
+                        <span class="price">¥25</span>
+                        <a href="menu.html" class="btn btn-small">查看详情</a>
+                    </div>
+                </div>
+
+                <!-- 卡布奇诺 -->
+                <div class="featured-item">
+                    <div class="item-image">
+                        <img src="images/Kabuqin.jpeg" alt="卡布奇诺">
+                    </div>
+                    <div class="item-info">
+                        <h3>卡布奇诺</h3>
+                        <p class="description">咖啡、牛奶与奶泡的完美平衡</p>
+                        <span class="price">¥30</span>
+                        <a href="menu.html" class="btn btn-small">查看详情</a>
+                    </div>
+                </div>
+
+                <!-- 手冲咖啡 -->
+                <div class="featured-item">
+                    <div class="item-image">
+                        <img src="images/Shouchong.jpg" alt="手冲咖啡">
+                    </div>
+                    <div class="item-info">
+                        <h3>手冲咖啡</h3>
+                        <p class="description">手工精心冲泡，保留咖啡原始风味</p>
+                        <span class="price">¥35</span>
+                        <a href="menu.html" class="btn btn-small">查看详情</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们简介 -->
+    <section class="about-preview">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>关于 Andthen 咖啡屋</h2>
+                    <p>Andthen咖啡屋是武汉SRC跑团专属，位于π健身房内。我们致力于为您提供最优质的咖啡体验。每一杯咖啡都经过精心挑选和烘焙，只为带给您最纯正的味道。</p>
+                    <ul class="features-list">
+                        <li>✓ 100% 阿拉比卡咖啡豆</li>
+                        <li>✓ 专业咖啡师团队</li>
+                        <li>✓ 舒适优雅的用餐环境</li>
+                        <li>✓ 免费 WiFi 充电设施</li>
+                    </ul>
+                    <a href="about.html" class="btn btn-primary">了解更多</a>
+                </div>
+                <div class="about-image">
+                    <img src="images/Andthen.png" alt="咖啡屋环境">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 营业时间与联系 -->
+    <section class="info-section">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">🕐</div>
+                    <h3>营业时间</h3>
+                    <p>周一至周日</p>
+                    <p class="highlight">8:00 - 21:00</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📍</div>
+                    <h3>店铺地址</h3>
+                    <p>武汉市武昌区民主路624号</p>
+                    <p class="highlight">华润置地公馆商铺三楼</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📞</div>
+                    <h3>联系电话</h3>
+                    <p>123-4567-890</p>
+                    <p class="highlight">欢迎预订</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚信息 -->
+    <footer>
+        <div class="footer-content">
+            <p class="copyright">© 2026 Andthen 咖啡屋 版权所有</p>
+        </div>
+    </footer>
+
+    <!-- 链接外部 JavaScript 文件 -->
+    <script src="js/script.js"></script>
+</body>
+</html>
